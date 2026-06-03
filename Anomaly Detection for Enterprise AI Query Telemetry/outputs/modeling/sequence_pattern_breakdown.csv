@@ -1,0 +1,13 @@
+model,pattern,test_sessions,detected,recall,avg_score
+GRU,slow_drip_exfiltration,6,6,1.0,0.7395982
+GRU,broad_retrieval_or_table_scan,1,1,1.0,0.8444775
+GRU,intent_drift,3,0,0.0,0.26919082
+GRU,privilege_escalation_or_sensitive_access_violation,3,2,0.6666666666666666,0.5855965
+GRU,high_entropy_exploration,1,0,0.0,0.29083672
+GRU,off_hours_sensitive_or_high_volume_access,1,1,1.0,0.8751823
+LSTM,slow_drip_exfiltration,6,6,1.0,0.99346226
+LSTM,broad_retrieval_or_table_scan,1,1,1.0,0.8950126
+LSTM,intent_drift,3,1,0.3333333333333333,0.41421404
+LSTM,privilege_escalation_or_sensitive_access_violation,3,2,0.6666666666666666,0.79775834
+LSTM,high_entropy_exploration,1,1,1.0,0.8209571
+LSTM,off_hours_sensitive_or_high_volume_access,1,1,1.0,0.9959682

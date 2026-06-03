@@ -1,0 +1,7 @@
+,0
+intent_drift,13
+privilege_escalation_or_sensitive_access_violation,13
+slow_drip_exfiltration,11
+broad_retrieval_or_table_scan,10
+high_entropy_exploration,8
+off_hours_sensitive_or_high_volume_access,8
